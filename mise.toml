@@ -2,7 +2,10 @@
 # Keep node in sync with .nvmrc.
 
 [tools]
-node = "26.13.0" # keep in sync with .nvmrc
+node = "26.15.1" # keep in sync with .nvmrc
 
 [settings]
 lockfile = true
+
+[tasks]
+ci = "npm install && npm run build && npm test && npm run lint && npm run fmt"
